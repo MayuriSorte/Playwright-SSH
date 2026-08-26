@@ -1,0 +1,9 @@
+{
+    "testing.followRunningTest": true,
+    "testing.alwaysRevealTestOnStateChange": true,
+    "playwright.reuseBrowser": false,
+    "playwright.showTrace": true,
+    "editor.suggest.snippetsPreventQuickSuggestions": true,
+    "editor.suggest.selectionMode": "always",
+    "editor.inlineSuggest.experimental.showOnSuggestConflict": "always"
+}
